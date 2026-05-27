@@ -20,6 +20,13 @@ A Machine Learning web application that predicts house prices in Bengaluru based
 * Interactive Streamlit interface
 * Real-time house price prediction
 * Data visualization dashboard
+---
+
+### Screenshots
+
+<img width="863" height="888" alt="Screenshot 2026-05-27 120703" src="https://github.com/user-attachments/assets/8203fb0b-5f82-474e-81fa-80e4b0870315" />
+
+---
 
 ### Technologies Used
 
@@ -44,6 +51,15 @@ A Deep Learning application that recognizes handwritten digits using a Convoluti
 * Prediction confidence visualization
 * Cached model loading
 * TensorFlow/Keras implementation
+
+---
+
+### Screenshots
+
+<img width="862" height="923" alt="Screenshot 2026-05-27 120904" src="https://github.com/user-attachments/assets/483e244a-13bf-4ea8-808c-177a5af1205f" />
+
+
+---
 
 ### Technologies Used
 
@@ -70,6 +86,15 @@ A Machine Learning classification project that predicts the species of an Iris f
 * Model accuracy display
 * Species information section
 
+---
+
+### Screenshots
+
+<img width="852" height="924" alt="Screenshot 2026-05-27 121056" src="https://github.com/user-attachments/assets/5c63e043-0323-4be9-8a3b-6551c76a5243" />
+
+
+---
+
 ### Technologies Used
 
 * Python
@@ -94,6 +119,17 @@ A professional Machine Learning dashboard that predicts whether a telecom custom
 * Churn distribution visualization
 * Interactive sidebar controls
 * Model accuracy evaluation
+
+---
+
+### Screenshots
+
+<img width="1482" height="864" alt="Screenshot 2026-05-27 121157" src="https://github.com/user-attachments/assets/8c2b9f5d-e68f-4c06-82e9-de4d1e262508" />
+<img width="410" height="535" alt="Screenshot 2026-05-27 121218" src="https://github.com/user-attachments/assets/53c2ac10-d189-40f1-9a0e-8cfa12ab11ef" />
+
+
+
+---
 
 ### Technologies Used
 
