@@ -203,10 +203,8 @@ This repository demonstrates practical implementation of:
 
 ---
 
+## 👨‍💻 Author
 
-
-# About Me
-
-I am passionate about Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, NLP, and Generative AI. I enjoy building practical AI applications and interactive dashboards that solve real-world problems.
+**Omkar Koli**
 
 
